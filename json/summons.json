@@ -1054,5 +1054,13 @@
 		"series": "アキエシシリーズ",
 		"type": "Summons",
 		"rare": "SSR"
+	},
+	{
+		"id": "0463",
+		"name": "ポペットバニット",
+		"attribute": "闇",
+		"series": "アキエシシリーズ",
+		"type": "Summons",
+		"rare": "SSR"
 	}
 ]

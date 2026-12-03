@@ -15402,6 +15402,60 @@
     "characterId": "0682"
   },
   {
+    "no": "680",
+    "rare": "SSR",
+    "name": "イド",
+    "attribute": "闇",
+    "series": "リミテッド",
+    "unlockWeapon": "ラグナロク",
+    "characterId": "0683"
+  },
+  {
+    "no": "681",
+    "rare": "SSR",
+    "name": "オイゲン",
+    "attribute": "風",
+    "series": "",
+    "unlockWeapon": "エスコートアームズ",
+    "characterId": "0684"
+  },
+  {
+    "no": "682",
+    "rare": "SSR",
+    "name": "アイル",
+    "attribute": "火",
+    "series": "",
+    "unlockWeapon": "イグナイトバンテージ",
+    "characterId": "0685"
+  },
+  {
+    "no": "683",
+    "rare": "SSR",
+    "name": "ファラ",
+    "attribute": "水",
+    "series": "",
+    "unlockWeapon": "レゾリュートソード",
+    "characterId": "0686"
+  },
+  {
+    "no": "684",
+    "rare": "SSR",
+    "name": "ラー",
+    "attribute": "風",
+    "series": "クリスマス",
+    "unlockWeapon": "ラー・エン・ペレト",
+    "characterId": "0687"
+  },
+  {
+    "no": "685",
+    "rare": "SSR",
+    "name": "ヴァイト",
+    "attribute": "光",
+    "series": "クリスマス",
+    "unlockWeapon": "アゾット・スパイア",
+    "characterId": "0688"
+  },
+  {
     "no": "1001",
     "rare": "SR",
     "name": "ノイシュ",
